@@ -1,0 +1,26 @@
+# Core App Framework
+streamlit>=1.35.0
+
+# Database
+pymongo[srv]>=4.6.0
+
+# Data & Math Visuals
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.15.0
+
+# AI, ML & Graph Algorithms
+scikit-learn>=1.2.0
+networkx>=3.0
+google-generativeai>=0.5.0
+
+# Maps & Geospatial
+folium>=0.15.0
+xyzservices>=2023.0
+
+# System diagnostics
+psutil>=5.9.0
+
+# File parsing (incident dataset upload)
+openpyxl>=3.1.0
+pdfplumber>=0.10.0

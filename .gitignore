@@ -1,0 +1,29 @@
+# DHARMA-X Git Ignore rules
+
+# Credentials and secrets
+.env
+
+# Python byte caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pkl
+*.db
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Operational logs & exports
+logs/
+exports/*.pdf
+exports/*.txt
+exports/*.csv
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
