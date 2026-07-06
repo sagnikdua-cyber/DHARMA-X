@@ -24,3 +24,4 @@ psutil>=5.9.0
 # File parsing (incident dataset upload)
 openpyxl>=3.1.0
 pdfplumber>=0.10.0
+python-dotenv>=1.0.0
